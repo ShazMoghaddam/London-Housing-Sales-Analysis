@@ -1,0 +1,31 @@
+{
+  "options": {
+    "color": [
+      "#BB5566",
+      "#DDAA33",
+      "#004488"
+    ],
+    "corners": 4,
+    "heading": "Homes sold in 2007, as the first version counted London and as published",
+    "highlight": "none",
+    "horizontal": true,
+    "labels": [
+      "First version: all 47 rows",
+      "England and Wales",
+      "London"
+    ],
+    "showValues": true,
+    "stat": "none",
+    "theme": "light",
+    "values": [
+      [
+        4056627,
+        1260290,
+        166446
+      ]
+    ],
+    "width": 700
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

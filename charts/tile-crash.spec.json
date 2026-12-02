@@ -1,0 +1,19 @@
+{
+  "options": {
+    "color": "#BB5566",
+    "corners": 4,
+    "heading": "The crash",
+    "height": 120,
+    "labels": [
+      "fewer sales, 2007 to 2009"
+    ],
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      55
+    ],
+    "width": 345
+  },
+  "spec": "bezel-charts/1",
+  "type": "gauge"
+}
