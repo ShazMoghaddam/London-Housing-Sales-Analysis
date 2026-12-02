@@ -1,0 +1,56 @@
+{
+  "options": {
+    "color": [
+      "#004488",
+      "#004488",
+      "#004488",
+      "#004488",
+      "#004488",
+      "#DDAA33",
+      "#DDAA33",
+      "#DDAA33",
+      "#DDAA33",
+      "#DDAA33"
+    ],
+    "corners": 4,
+    "decimals": 0,
+    "goal": 100,
+    "goalLabel": "Back to 2007",
+    "heading": "Sales in 2014 as a share of 2007: the five strongest and five weakest boroughs",
+    "highlight": "none",
+    "horizontal": true,
+    "labels": [
+      "City of London",
+      "Tower Hamlets",
+      "Greenwich",
+      "Hackney",
+      "Bexley",
+      "Newham",
+      "Westminster",
+      "Enfield",
+      "Ealing",
+      "Barking and Dagenham"
+    ],
+    "showValues": true,
+    "stat": "none",
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      [
+        100,
+        90,
+        84,
+        77,
+        76,
+        64,
+        64,
+        57,
+        53,
+        51
+      ]
+    ],
+    "width": 700
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

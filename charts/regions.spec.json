@@ -1,0 +1,54 @@
+{
+  "options": {
+    "color": [
+      "#004488",
+      "#004488",
+      "#004488",
+      "#BB5566",
+      "#004488",
+      "#004488",
+      "#004488",
+      "#004488",
+      "#004488",
+      "#004488"
+    ],
+    "corners": 4,
+    "decimals": 0,
+    "heading": "Sales in 2014 as a share of 2007, by region",
+    "highlight": "none",
+    "horizontal": true,
+    "labels": [
+      "North East",
+      "North West",
+      "Yorkshire and the Humber",
+      "London",
+      "West Midlands",
+      "Wales",
+      "East Midlands",
+      "South East",
+      "East",
+      "South West"
+    ],
+    "showValues": true,
+    "stat": "none",
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      [
+        56,
+        62,
+        65,
+        70,
+        71,
+        72,
+        74,
+        76,
+        78,
+        80
+      ]
+    ],
+    "width": 700
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}
